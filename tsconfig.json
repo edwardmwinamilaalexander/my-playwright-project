@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2019",
+    "module": "esnext", // Keeps your imports/exports modern
+    "moduleResolution": "node", // Tells TS to look in node_modules/ for the @ folder
+    "types": ["node", "@playwright/test"], 
+
+    "strict": true,
+    "esModuleInterop": true, // Essential for ES2019 to talk to CommonJS packages
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}
