@@ -133,12 +133,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 8628,
+                  "duration": 9884,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:24.959Z",
+                  "startTime": "2026-03-18T16:44:51.420Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -167,12 +167,12 @@
                   "workerIndex": 1,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 10180,
+                  "duration": 9457,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:24.936Z",
+                  "startTime": "2026-03-18T16:44:51.459Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -201,12 +201,12 @@
                   "workerIndex": 3,
                   "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 10977,
+                  "duration": 6994,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:25.055Z",
+                  "startTime": "2026-03-18T16:44:51.518Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -232,15 +232,15 @@
               "projectName": "firefox",
               "results": [
                 {
-                  "workerIndex": 5,
-                  "parallelIndex": 0,
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 15525,
+                  "duration": 4681,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:43.240Z",
+                  "startTime": "2026-03-18T16:45:01.005Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -266,15 +266,15 @@
               "projectName": "webkit",
               "results": [
                 {
-                  "workerIndex": 6,
-                  "parallelIndex": 2,
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4949,
+                  "duration": 6520,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:43.521Z",
+                  "startTime": "2026-03-18T16:45:09.806Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -300,15 +300,15 @@
               "projectName": "webkit",
               "results": [
                 {
-                  "workerIndex": 7,
-                  "parallelIndex": 3,
+                  "workerIndex": 6,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 11438,
+                  "duration": 9241,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:47.136Z",
+                  "startTime": "2026-03-18T16:45:10.185Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -335,14 +335,14 @@
               "results": [
                 {
                   "workerIndex": 8,
-                  "parallelIndex": 3,
+                  "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3233,
+                  "duration": 3700,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:50:10.112Z",
+                  "startTime": "2026-03-18T16:45:25.220Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -368,15 +368,15 @@
               "projectName": "Mobile Safari",
               "results": [
                 {
-                  "workerIndex": 10,
-                  "parallelIndex": 0,
+                  "workerIndex": 9,
+                  "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 5058,
+                  "duration": 4980,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:50:15.379Z",
+                  "startTime": "2026-03-18T16:45:27.717Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -413,12 +413,12 @@
                   "workerIndex": 2,
                   "parallelIndex": 2,
                   "status": "passed",
-                  "duration": 11770,
+                  "duration": 10464,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:25.007Z",
+                  "startTime": "2026-03-18T16:44:51.780Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -447,12 +447,12 @@
                   "workerIndex": 4,
                   "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 22967,
+                  "duration": 11302,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:42.892Z",
+                  "startTime": "2026-03-18T16:45:09.855Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -478,15 +478,15 @@
               "projectName": "webkit",
               "results": [
                 {
-                  "workerIndex": 6,
-                  "parallelIndex": 2,
+                  "workerIndex": 7,
+                  "parallelIndex": 3,
                   "status": "passed",
-                  "duration": 18107,
+                  "duration": 12551,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:49:48.765Z",
+                  "startTime": "2026-03-18T16:45:15.382Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -512,15 +512,15 @@
               "projectName": "Mobile Safari",
               "results": [
                 {
-                  "workerIndex": 9,
-                  "parallelIndex": 2,
+                  "workerIndex": 10,
+                  "parallelIndex": 1,
                   "status": "passed",
-                  "duration": 7899,
+                  "duration": 5391,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-03-17T16:50:14.000Z",
+                  "startTime": "2026-03-18T16:45:33.003Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -538,8 +538,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-03-17T16:49:22.378Z",
-    "duration": 59876.159,
+    "startTime": "2026-03-18T16:44:47.571Z",
+    "duration": 51138.098000000005,
     "expected": 12,
     "skipped": 0,
     "unexpected": 0,
